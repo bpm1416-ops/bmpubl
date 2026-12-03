@@ -114,6 +114,7 @@ HEAD_TEMPLATE = """<!DOCTYPE html>
               <li><a href="{root}schlagerbuch.html">Das Schlagerbuch</a></li>
               <li><a href="{root}kinderliederbuch.html">Das Kinderliederbuch</a></li>
               <li><a href="{root}weihnachten.html">Das Weihnachtsliederbuch</a></li>
+              <li><a href="{root}45-weihnachtslied-klassiker-violine.html">45 Weihnachtslied-Klassiker für Violine</a></li>
             </ul>
           </li>
           <li class="has-dropdown">
@@ -122,6 +123,7 @@ HEAD_TEMPLATE = """<!DOCTYPE html>
               <li><a href="{root}gitarre.html">Gitarre</a></li>
               <li><a href="{root}ukulele.html">Ukulele</a></li>
               <li><a href="{root}klavier.html">Klavier</a></li>
+              <li><a href="{root}45-weihnachtslied-klassiker-violine.html">Violine</a></li>
               <li><a href="{root}weitere-instrumente.html">Weitere Instrumente</a></li>
             </ul>
           </li>
@@ -151,6 +153,7 @@ FOOTER_TEMPLATE = """
             <li><a href="{root}schlagerbuch.html">Das Schlagerbuch</a></li>
             <li><a href="{root}kinderliederbuch.html">Das Kinderliederbuch</a></li>
             <li><a href="{root}weihnachten.html">Weihnachtsliederbuch</a></li>
+            <li><a href="{root}45-weihnachtslied-klassiker-violine.html">45 Klassiker für Violine</a></li>
           </ul>
         </div>
         <div class="footer-nav">

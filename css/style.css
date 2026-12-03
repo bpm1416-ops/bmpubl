@@ -1342,3 +1342,34 @@ h3 { font-size: 1.2rem; margin-bottom: 0.5rem; }
 .instrument-nav-links a.active {
   background: rgba(255,255,255,0.3);
 }
+
+/* Spotify-Playlist direkt im Buch-Hero (z. B. Violine mit Play-Along) */
+.hero-playlist { max-width: 520px; margin: 0 0 1.5rem; }
+.hero-playlist .hero-playlist-label {
+  color: #fff;
+  font-weight: 600;
+  margin-bottom: 0.6rem;
+}
+.hero-playlist iframe { display: block; }
+
+/* Liste der Download-Händler (Buchseite Violine) */
+.download-shops { display: grid; grid-template-columns: 1fr; gap: 1.5rem; margin-top: 1.25rem; }
+@media (min-width: 680px) { .download-shops { grid-template-columns: 1fr 2fr; } }
+.download-shops h3 { font-size: 1.05rem; margin-bottom: 0.6rem; }
+.download-shops ul { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.download-shops a {
+  display: inline-block; padding: 0.4rem 0.9rem; border-radius: 999px;
+  border: 1px solid var(--color-accent); color: var(--color-accent);
+  text-decoration: none; font-size: 0.92rem; background: #fff;
+}
+.download-shops a:hover { background: var(--color-accent); color: #fff; }
+.hero-playlist .hero-playlist-alt { font-size: 0.9rem; margin: 0.5rem 0 0; color: rgba(255,255,255,0.8); }
+.hero-playlist .hero-playlist-alt a { color: #fff; text-decoration: underline; }
+
+/* Fließtext-Links und Aufzählungen in Beschreibungsabschnitten */
+.description-section p a, .versions-section p a, .versions-table small a { color: var(--color-accent); text-decoration: underline; }
+.description-section p a:hover { color: var(--color-header); }
+.bullet-list { list-style: disc; padding-left: 1.4rem; margin: 0.5rem 0 0; }
+.bullet-list li { margin-bottom: 0.5rem; line-height: 1.6; }
+.book-hero-content p.hero-download { color: #fff; margin-top: -0.75rem; }
+.book-hero-content p.hero-download a { color: var(--color-accent); text-decoration: underline; font-weight: 600; }

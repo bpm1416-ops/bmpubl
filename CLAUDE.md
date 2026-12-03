@@ -19,6 +19,7 @@ Diese Datei ersetzt das lokale Claude-Gedächtnis auf Rechnern, auf denen es nic
 
 ## Seitenstruktur
 - Echte Seiten im Root: `index`, `fetenbuch`, `rock-pop`, `rock-pop-2`, `weihnachten`, `kinderliederbuch`, `schlagerbuch`, `folk`, `autor`, `blog`, `kontakt`, `impressum`, `datenschutz`, dazu `gitarre`, `ukulele`, `klavier`, `weitere-instrumente`, `404`.
+- Eigene Buchseite `45-weihnachtslied-klassiker-violine.html` (seit 2026-12-03): steht im Menü „Bücher“ und als „Violine“ im Menü „Instrumente“ (auch im Footer und in `scripts/generate_blog.py`). Besonderheit: Spotify-Playlist sitzt im Hero direkt unter der Kurzbeschreibung (CSS `.hero-playlist`). Achtung: Die Playlist ist nur zum Anhören; die Play-Alongs gibt es per Downloadcode im Heft (auch im PDF, 12,99 €). Neue Menüeinträge immer in allen Root- und Blog-Seiten **und** im Generator ergänzen.
 - Ordner wie `45-2/`, `fb/`, `kinder/`, `vl/`, `wb/`, `weihnachten/` usw. sind **reine Redirect-Stubs** für alte URLs. Nicht bearbeiten, immer die Root-`.html` editieren. Kurzlinks (z. B. `/geige`) sind ebenfalls Stubs.
 - Blog: `blog/*.html` (generiert), Index `blog/articles.json`, Bilder `images/blog/`. Buchcover `images/covers/`.
 - `google7751d9d8b49c7dba.html` im Root **nicht löschen** (Search-Console-Verifizierung).
@@ -40,7 +41,7 @@ Nur nach Thema und Hauptprodukt fragen, den Rest ohne Rückfrage abarbeiten:
 Entwürfe von außen (z. B. alte byclaire-Entwürfe) vor dem Generieren inhaltlich prüfen: Dateiname passt zum Inhalt? Veraltete `bmpubl.com`-Links? byclaire-CTA-Reste (`app.byclaire.co`, `data-claire-slot`) entfernen. `.rtf` vorher mit `textutil -convert txt -stdout` umwandeln. Anzahl im Titel mit den tatsächlich gelisteten Liedern abgleichen.
 
 ## Wichtige Fakten zu Produkten
-- Klavier-Ausgaben gibt es nur für Kinderliederbuch, Weihnachtsliederbuch und Fetenbuch (ED 23953, 26,50 €, 23 × 30 cm, Spiralbindung). C-Stimme/Blockflöte und Violine gibt es nur beim Weihnachtsliederbuch (Violine: kompakte Ausgabe „45 Weihnachtslied-Klassiker“, 48 S., 23 × 30 cm, 18,50 €).
+- Klavier-Ausgaben gibt es nur für Kinderliederbuch, Weihnachtsliederbuch und Fetenbuch (ED 23953, 26,50 €, 23 × 30 cm, Spiralbindung). C-Stimme/Blockflöte und Violine gibt es nur beim Weihnachtsliederbuch (Violine: kompakte Ausgabe „45 Weihnachtslied-Klassiker“, 48 S., 23 × 30 cm, 18,50 €). Violine-Heft: mit Fingersätzen, Schwierigkeitsgrad immer „leicht gesetzt“ (nicht „leicht bis mittelschwer“), Play-Alongs mit 2. Violine und Cello per Downloadcode, auch als PDF für 12,99 €.
 - Fetenbuch-Inhalt: aktuelle Ausgabe ohne „Guantanamera“, mit „Aber bitte mit Sahne“ und „Griechischer Wein“. Die Website schreibt „Alle Lieder“ statt „100 Lieder“.
 - Pro Ausgabe gibt es eine Schott-ED-Nummer. Beim Weihnachtsliederbuch: Gitarre 22935, Ukulele 22936, XXL (Gitarre und Ukulele) 24197, früher 22802 (nur Gitarre), Klavier 23646.
 
